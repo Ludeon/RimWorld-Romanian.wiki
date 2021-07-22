@@ -85,3 +85,4 @@ This non-exhaustive table is for keeping consistent translations of certain word
 |outlaw|proscris|
 |straw matting|așternut de paie|
 |supression|subjugare|
+|enslave|înrobire|
