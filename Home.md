@@ -84,3 +84,4 @@ This non-exhaustive table is for keeping consistent translations of certain word
 |nuzzle|giugiulit|
 |outlaw|proscris|
 |straw matting|așternut de paie|
+|supression|subjugare|
