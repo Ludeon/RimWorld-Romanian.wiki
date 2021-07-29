@@ -1,6 +1,6 @@
 În directorul Strings se află colecții diverse de cuvinte (substantive, ajective, verbe, părți de cuvinte, etc).
 
-În tagurile de script, substantivele adesea trebuie declinate la forma lor corectă. Un exemplu pentru substantivul "chitară":
+În tagurile de script, substantivele adesea trebuie declinate la forma lor corectă. [Un exemplu pentru substantivul "chitară"](https://www.pluralul.ro/plural-pentru-chitara.html):
 
 |chitară           |Singular             ||Plural||
 |-|-|-|-|-|
