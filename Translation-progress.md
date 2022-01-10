@@ -13,10 +13,17 @@ Note: The overall progress across all expansions is the last line (Path ".")
 
 |%done|EN_words|w_density|w_script|Path|
 |-:|-:|-:|-:|:-|
-|16.43| 44883| 9|14161|Ideology|
-|80.42| 21865|11| 6197|Royalty|
-|91.78|119766| 7|14653|Core|
-|72.32|186514| 8|35011|.|
+| 80.69|  6711| 7|     |Ideology/Keyed|
+|  5.13| 38172|10|14161|Ideology/DefInjected|
+| 16.43| 44883| 9|14161|Ideology|
+| 96.82|  3330|10|     |Royalty/Keyed|
+| 77.48| 18535|11| 6197|Royalty/DefInjected|
+| 80.42| 21865|11| 6197|Royalty|
+| 98.62| 25464| 6|   21|Core/Keyed|
+| 84.63| 61743| 6|14632|Core/DefInjected|
+|100.00| 32559|10|     |Core/Backstories|
+| 91.78|119766| 7|14653|Core|
+| 72.32|186514| 8|35011|.|
 
 ## File by file progress
 
