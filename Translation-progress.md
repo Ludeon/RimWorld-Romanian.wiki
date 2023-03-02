@@ -14,7 +14,7 @@ Note: The overall progress across all expansions is the last line (Path ".")
 |%done|EN_words|w_density|w_script|Path|
 |-:|-:|-:|-:|:-|
 |85.99| 95316| 7|14639|Core/DefInjected|
-|91.30| 27509| 6|   21|Core/Keyed|
+|91.31| 27509| 6|   21|Core/Keyed|
 |87.18|122825| 7|14660|Core|
 | 5.11| 38246|10|14396|Ideology/DefInjected|
 |77.09|  6791| 7|     |Ideology/Keyed|
@@ -314,7 +314,7 @@ Note: files under 100 words are hidden, however all folders are shown
 | 86.01|   808|  6|     |Core/Keyed/Designators.xml|
 | 95.29|  2398|  9|     |Core/Keyed/Dialog_StatsReports.xml|
 |100.00|   231|  9|     |Core/Keyed/Dialog_Trees.xml|
-| 91.95|  4135|  7|     |Core/Keyed/Dialogs_Various.xml|
+| 92.02|  4135|  7|     |Core/Keyed/Dialogs_Various.xml|
 | 86.09|   230|  2|     |Core/Keyed/Enums.xml|
 | 90.93|   849|  3|     |Core/Keyed/FloatMenu.xml|
 | 90.34|  1688|  7|     |Core/Keyed/GameplayCommands.xml|
@@ -330,7 +330,7 @@ Note: files under 100 words are hidden, however all folders are shown
 | 96.99|   133|  6|     |Core/Keyed/ScenParts.xml|
 | 68.32|   101|  3|     |Core/Keyed/Skills.xml|
 | 99.03|   103|  4|     |Core/Keyed/WITabs.xml|
-| 91.30| 27509|  6|   21|Core/Keyed|
+| 91.31| 27509|  6|   21|Core/Keyed|
 | 87.18|122825|  7|14660|Core|
 |100.00|   534| 13|     |Ideology/DefInjected/AbilityDef/Abilities.xml|
 |100.00|   534| 13|     |Ideology/DefInjected/AbilityDef|
