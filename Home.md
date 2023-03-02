@@ -86,3 +86,5 @@ This non-exhaustive table is for keeping consistent translations of certain word
 |straw matting|așternut de paie|
 |supression|subjugare|
 |enslave|înrobire|
+|ranged weapon|?|
+|melee weapon|?|
