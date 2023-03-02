@@ -88,3 +88,4 @@ This non-exhaustive table is for keeping consistent translations of certain word
 |enslave|înrobire|
 |ranged weapon|?|
 |melee weapon|?|
+| safe dose interval| ? |
