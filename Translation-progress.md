@@ -14,15 +14,15 @@ Note: The overall progress across all expansions is the last line (Path ".")
 |%done|EN_words|w_density|w_script|Path|
 |-:|-:|-:|-:|:-|
 |85.99| 95316| 7|14639|Core/DefInjected|
-|91.31| 27509| 6|   21|Core/Keyed|
-|87.18|122825| 7|14660|Core|
+|91.44| 27509| 6|   21|Core/Keyed|
+|87.21|122825| 7|14660|Core|
 | 5.11| 38246|10|14396|Ideology/DefInjected|
-|77.09|  6791| 7|     |Ideology/Keyed|
-|15.96| 45037|10|14396|Ideology|
+|77.28|  6791| 7|     |Ideology/Keyed|
+|15.99| 45037|10|14396|Ideology|
 |77.35| 20822|10| 6360|Royalty/DefInjected|
 |96.09|  3224|11|     |Royalty/Keyed|
 |79.86| 24046|10| 6360|Royalty|
-|69.55|191908| 8|35416|.|
+|69.58|191908| 8|35416|.|
 
 ## File by file progress
 
@@ -320,18 +320,18 @@ Note: files under 100 words are hidden, however all folders are shown
 | 90.34|  1688|  7|     |Core/Keyed/GameplayCommands.xml|
 | 92.34|   744|  4|     |Core/Keyed/ITabs.xml|
 | 99.48|  1157| 12|     |Core/Keyed/Incidents.xml|
-| 96.83|  2426| 11|     |Core/Keyed/Letters.xml|
+| 97.16|  2426| 11|     |Core/Keyed/Letters.xml|
 | 98.83|   853|  5|     |Core/Keyed/MainTabs.xml|
-| 41.77|   419|  6|     |Core/Keyed/Menu_Options.xml|
-| 90.18|  2455|  7|   21|Core/Keyed/Menus_Main.xml|
+| 43.44|   419|  6|     |Core/Keyed/Menu_Options.xml|
+| 90.47|  2455|  7|   21|Core/Keyed/Menus_Main.xml|
 | 92.13|  2413|  7|     |Core/Keyed/Messages.xml|
 | 96.53|   375|  5|     |Core/Keyed/Misc.xml|
-| 87.26|  3610|  4|     |Core/Keyed/Misc_Gameplay.xml|
-| 96.99|   133|  6|     |Core/Keyed/ScenParts.xml|
-| 68.32|   101|  3|     |Core/Keyed/Skills.xml|
+| 87.45|  3610|  4|     |Core/Keyed/Misc_Gameplay.xml|
+|100.00|   133|  6|     |Core/Keyed/ScenParts.xml|
+| 70.30|   101|  3|     |Core/Keyed/Skills.xml|
 | 99.03|   103|  4|     |Core/Keyed/WITabs.xml|
-| 91.31| 27509|  6|   21|Core/Keyed|
-| 87.18|122825|  7|14660|Core|
+| 91.44| 27509|  6|   21|Core/Keyed|
+| 87.21|122825|  7|14660|Core|
 |100.00|   534| 13|     |Ideology/DefInjected/AbilityDef/Abilities.xml|
 |100.00|   534| 13|     |Ideology/DefInjected/AbilityDef|
 |100.00|    20|  5|     |Ideology/DefInjected/ConceptDef|
@@ -464,9 +464,9 @@ Note: files under 100 words are hidden, however all folders are shown
 | 93.95|  1091| 14|     |Ideology/Keyed/Letters.xml|
 | 78.54|   522|  5|     |Ideology/Keyed/MainTabs.xml|
 | 83.06|   490|  8|     |Ideology/Keyed/Messages.xml|
-| 74.12|  1816|  6|     |Ideology/Keyed/Misc_Gameplay.xml|
-| 77.09|  6791|  7|     |Ideology/Keyed|
-| 15.96| 45037| 10|14396|Ideology|
+| 74.83|  1816|  6|     |Ideology/Keyed/Misc_Gameplay.xml|
+| 77.28|  6791|  7|     |Ideology/Keyed|
+| 15.99| 45037| 10|14396|Ideology|
 |100.00|  1001| 16|     |Royalty/DefInjected/AbilityDef/Abilities.xml|
 |100.00|  1001| 16|     |Royalty/DefInjected/AbilityDef|
 |100.00|   549|  8|     |Royalty/DefInjected/BackstoryDef/ImperialCommon_Adult.xml|
@@ -575,4 +575,4 @@ Note: files under 100 words are hidden, however all folders are shown
 | 98.77|   568|  8|     |Royalty/Keyed/Misc_Gameplay.xml|
 | 96.09|  3224| 11|     |Royalty/Keyed|
 | 79.86| 24046| 10| 6360|Royalty|
-| 69.55|191908|  8|35416|.|
+| 69.58|191908|  8|35416|.|
