@@ -13,16 +13,16 @@ Note: The overall progress across all expansions is the last line (Path ".")
 
 |%done|EN_words|w_density|w_script|Path|
 |-:|-:|-:|-:|:-|
-|85.99| 95316| 7|14639|Core/DefInjected|
-|91.44| 27509| 6|   21|Core/Keyed|
-|87.21|122825| 7|14660|Core|
+|86.00| 95362| 7|14639|Core/DefInjected|
+|91.40| 27525| 6|   21|Core/Keyed|
+|87.21|122887| 7|14660|Core|
 | 5.11| 38246|10|14396|Ideology/DefInjected|
-|77.28|  6791| 7|     |Ideology/Keyed|
-|15.99| 45037|10|14396|Ideology|
+|77.28|  6792| 7|     |Ideology/Keyed|
+|16.00| 45038|10|14396|Ideology|
 |77.35| 20822|10| 6360|Royalty/DefInjected|
 |96.09|  3224|11|     |Royalty/Keyed|
 |79.86| 24046|10| 6360|Royalty|
-|69.58|191908| 8|35416|.|
+|69.58|191971| 8|35416|.|
 
 ## File by file progress
 
@@ -39,12 +39,12 @@ Note: files under 100 words are hidden, however all folders are shown
 |100.00|   538|  8|     |Core/DefInjected/BackstoryDef/Offworld_Specific_Adult.xml|
 |100.00|   309|  9|     |Core/DefInjected/BackstoryDef/Offworld_Specific_Child.xml|
 |100.00|   227|  9|     |Core/DefInjected/BackstoryDef/Pirate_Adult.xml|
-| 98.50| 12386| 10|     |Core/DefInjected/BackstoryDef/Solid_Adult.xml|
-| 98.77| 12395| 10|     |Core/DefInjected/BackstoryDef/Solid_Child.xml|
+| 98.50| 12401| 10|     |Core/DefInjected/BackstoryDef/Solid_Adult.xml|
+| 98.77| 12426| 10|     |Core/DefInjected/BackstoryDef/Solid_Child.xml|
 |  0.00|   105|  4|     |Core/DefInjected/BackstoryDef/Special.xml|
 |100.00|   836|  7|     |Core/DefInjected/BackstoryDef/Tribal_Adult.xml|
 |100.00|   422|  8|     |Core/DefInjected/BackstoryDef/Tribal_Child.xml|
-| 98.37| 30349| 10|     |Core/DefInjected/BackstoryDef|
+| 98.37| 30395| 10|     |Core/DefInjected/BackstoryDef|
 |100.00|    40|  1|     |Core/DefInjected/BeardDef|
 |100.00|    10|  3|     |Core/DefInjected/BillRepeatModeDef|
 |100.00|    10|  3|     |Core/DefInjected/BillStoreModeDef|
@@ -309,7 +309,7 @@ Note: files under 100 words are hidden, however all folders are shown
 |100.00|   277|  3|     |Core/DefInjected/WorkTypeDef/WorkTypes.xml|
 |100.00|   277|  3|     |Core/DefInjected/WorkTypeDef|
 |100.00|    68|  3|     |Core/DefInjected/WorldObjectDef|
-| 85.99| 95316|  7|14639|Core/DefInjected|
+| 86.00| 95362|  7|14639|Core/DefInjected|
 | 89.81|  2052| 15|     |Core/Keyed/Alerts.xml|
 | 86.01|   808|  6|     |Core/Keyed/Designators.xml|
 | 95.29|  2398|  9|     |Core/Keyed/Dialog_StatsReports.xml|
@@ -317,21 +317,21 @@ Note: files under 100 words are hidden, however all folders are shown
 | 92.02|  4135|  7|     |Core/Keyed/Dialogs_Various.xml|
 | 86.09|   230|  2|     |Core/Keyed/Enums.xml|
 | 90.93|   849|  3|     |Core/Keyed/FloatMenu.xml|
-| 90.34|  1688|  7|     |Core/Keyed/GameplayCommands.xml|
+| 89.97|  1695|  7|     |Core/Keyed/GameplayCommands.xml|
 | 92.34|   744|  4|     |Core/Keyed/ITabs.xml|
 | 99.48|  1157| 12|     |Core/Keyed/Incidents.xml|
 | 97.16|  2426| 11|     |Core/Keyed/Letters.xml|
 | 98.83|   853|  5|     |Core/Keyed/MainTabs.xml|
 | 43.44|   419|  6|     |Core/Keyed/Menu_Options.xml|
-| 90.47|  2455|  7|   21|Core/Keyed/Menus_Main.xml|
+| 90.63|  2455|  7|   21|Core/Keyed/Menus_Main.xml|
 | 92.13|  2413|  7|     |Core/Keyed/Messages.xml|
 | 96.53|   375|  5|     |Core/Keyed/Misc.xml|
-| 87.45|  3610|  4|     |Core/Keyed/Misc_Gameplay.xml|
+| 87.23|  3619|  4|     |Core/Keyed/Misc_Gameplay.xml|
 |100.00|   133|  6|     |Core/Keyed/ScenParts.xml|
 | 70.30|   101|  3|     |Core/Keyed/Skills.xml|
 | 99.03|   103|  4|     |Core/Keyed/WITabs.xml|
-| 91.44| 27509|  6|   21|Core/Keyed|
-| 87.21|122825|  7|14660|Core|
+| 91.40| 27525|  6|   21|Core/Keyed|
+| 87.21|122887|  7|14660|Core|
 |100.00|   534| 13|     |Ideology/DefInjected/AbilityDef/Abilities.xml|
 |100.00|   534| 13|     |Ideology/DefInjected/AbilityDef|
 |100.00|    20|  5|     |Ideology/DefInjected/ConceptDef|
@@ -457,7 +457,7 @@ Note: files under 100 words are hidden, however all folders are shown
 |  5.11| 38246| 10|14396|Ideology/DefInjected|
 | 82.87|   724| 13|     |Ideology/Keyed/Alerts.xml|
 | 83.95|   162|  6|     |Ideology/Keyed/Dialog_StatsReports.xml|
-| 61.96|  1083|  7|     |Ideology/Keyed/Dialogs_Various.xml|
+| 61.99|  1084|  7|     |Ideology/Keyed/Dialogs_Various.xml|
 | 55.94|   438|  5|     |Ideology/Keyed/FloatMenu.xml|
 | 71.05|   114|  8|     |Ideology/Keyed/GameplayCommands.xml|
 | 89.05|   338|  8|     |Ideology/Keyed/ITabs.xml|
@@ -465,8 +465,8 @@ Note: files under 100 words are hidden, however all folders are shown
 | 78.54|   522|  5|     |Ideology/Keyed/MainTabs.xml|
 | 83.06|   490|  8|     |Ideology/Keyed/Messages.xml|
 | 74.83|  1816|  6|     |Ideology/Keyed/Misc_Gameplay.xml|
-| 77.28|  6791|  7|     |Ideology/Keyed|
-| 15.99| 45037| 10|14396|Ideology|
+| 77.28|  6792|  7|     |Ideology/Keyed|
+| 16.00| 45038| 10|14396|Ideology|
 |100.00|  1001| 16|     |Royalty/DefInjected/AbilityDef/Abilities.xml|
 |100.00|  1001| 16|     |Royalty/DefInjected/AbilityDef|
 |100.00|   549|  8|     |Royalty/DefInjected/BackstoryDef/ImperialCommon_Adult.xml|
@@ -575,4 +575,4 @@ Note: files under 100 words are hidden, however all folders are shown
 | 98.77|   568|  8|     |Royalty/Keyed/Misc_Gameplay.xml|
 | 96.09|  3224| 11|     |Royalty/Keyed|
 | 79.86| 24046| 10| 6360|Royalty|
-| 69.58|191908|  8|35416|.|
+| 69.58|191971|  8|35416|.|
